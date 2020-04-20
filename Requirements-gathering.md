@@ -1,0 +1,1 @@
+This page will serve as a notepad to gather, sort, and group requirements so that we can define feature sets, boundaries, and responsibilities.
